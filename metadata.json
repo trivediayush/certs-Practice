@@ -1,0 +1,6 @@
+{
+  "name": "CertBench — Terraform, AWS & CKA 2026 Exam Simulator",
+  "description": "Authentic certification practice platform for HashiCorp Terraform Associate (003/004), AWS Solutions Architect Associate (SAA-C03), and CKA (2026) with timed mocks, hands-on terminal labs, analytics, and detailed answer sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
